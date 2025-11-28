@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inicio - Mosa Lina Gifs</title>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <a href="index.html" class="active">INICIO</a>
+        <a href="favs.html">FAVS</a>
+    </aside>
+
+    <main class="content">
+        <div class="upload-box">
+            <input type="file" id="gifInput" accept=".gif">
+            <button onclick="uploadGif()">Subir GIF</button>
+        </div>
+
+        <div id="gifContainer" class="gif-list"></div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

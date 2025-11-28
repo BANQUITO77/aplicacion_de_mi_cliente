@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    background: #1e2b2f;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100%;
+    background: #7a7a7a;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar a {
+    padding: 30px;
+    text-decoration: none;
+    color: black;
+    background: #cfcfcf;
+    display: block;
+    font-size: 20px;
+    text-align: center;
+}
+
+.sidebar a.active {
+    background: white;
+    font-weight: bold;
+}
+
+.content {
+    margin-left: 160px;
+    padding: 20px;
+}
+
+.upload-box {
+    background: #234047;
+    padding: 20px;
+    width: 80%;
+    margin-bottom: 20px;
+}
+
+.gif-card {
+    background: #2f3d44;
+    padding: 10px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.gif-card img {
+    width: 100%;
+    height: auto;
+}
+
+.star {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 32px;
+    cursor: pointer;
+}
+
+.star.active {
+    color: gold;
+}
